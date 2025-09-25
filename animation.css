@@ -1,0 +1,250 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.express-relative img{
+    width: 100%;
+    height:165px;
+}
+.street-light-floor-relative{
+    position: relative;
+    background-color: rgb(41, 40, 40);
+    padding: 35px;
+}
+.relative-1 img{
+    position: relative;
+   
+}
+.absolute-1{
+    position: absolute;
+    top:200px;
+    width: 100%;
+    height: 300px;
+}
+.absolute-1 img{
+    width: 100%;
+    height: 300px;
+}
+#road-color-1{
+    background-color: rgb(65, 248, 65);
+    padding: 6px;
+    border: none;
+}
+#bird-container1 img{
+    position: absolute;
+    bottom:250px;
+    left: 0px;
+    height: 100px;
+    width: 150px;
+    animation: straight-bird 10s linear 1s infinite; 
+}
+@keyframes straight-bird {
+    from {
+        transform: translate(1500px, 0px);
+    }
+    to {
+        transform: translate(-150px, 0px);
+    }
+}
+#bird-container2 img{
+    position: absolute;
+    left: 1000px;
+    height: 100px;
+    width: 100px;
+    animation: cycle-bird 15s linear 1s infinite; 
+}
+@keyframes cycle-bird{
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+#road-track img{
+    position: absolute;
+    top: 230px;
+    width: 100%;
+    height: 170px;
+    left: 0px;  
+}
+#girl-container img{
+    position: absolute;
+    top: 40px;
+    width: 150px;
+    height: 100px;
+    right: 50px;
+     z-index: 100;
+     animation: girl 15s linear 1s infinite; 
+}
+@keyframes girl {
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(1500px, 0px);
+    }
+}
+#boy-container img{
+    position: absolute;
+    top: 0px;
+    width: 150px;
+    height: 100px;
+    left: 0px;
+     z-index: 100;
+    animation: boy 15s linear 1s infinite; 
+}
+@keyframes boy {
+    from {
+        transform: translate(1500px, 0px);
+    }
+    to {
+        transform: translate(-150px, 0px);
+    }
+}
+#airplain-container img{
+    position: absolute;
+    left: 0px;
+    height: 100px;
+    width: 300px;
+    animation: airplane 2s linear 1s infinite; 
+}
+@keyframes airplane {
+    from {
+        transform: translate(1500px, 0px);
+    }
+    to {
+        transform: translate(-150px, 0px);
+    }
+}
+#chopper-container img{
+    position: absolute;
+    left: 0px;
+    height: 160px;
+    width: 150px;
+    top:100px;
+    animation: chopper 5s linear 1s infinite; 
+}
+@keyframes chopper {
+    from {
+        transform: translate(1500px, 0px);
+    }
+    to {
+        transform: translate(-150px, 0px);
+    }
+}
+.express-relative{
+    position: relative;
+}
+.street-light-floor-relative{
+    position: relative;
+}
+#motorcyclist img{
+    position: absolute;
+     width: 150px;
+    height: 150px;
+    top: 310px;
+    animation: motorcyclist 3s linear 1s infinite; 
+}
+@keyframes motorcyclist {
+    from {
+        transform: translate(1500px, 0px);
+    }
+    to {
+        transform: translate(-150px, 0px);
+    }
+}
+#yellow-taxi img{
+    position: absolute;
+     width: 180px;
+    height: 200px;
+    top: 300px;
+    left: 0px;
+    animation: yellow-taxi 4s linear 1s infinite; 
+}
+@keyframes yellow-taxi {
+    from {
+        transform: translate(1500px, 0px);
+    }
+    to {
+        transform: translate(-150px, 0px);
+    }
+}
+#pick-up-car img{
+    position: absolute;
+     width: 170px;
+    height: 200px;
+    top: 350px;
+    left: 0px;
+    animation: pickup-car 2.5s linear 1s infinite;
+}
+@keyframes pickup-car {
+    from {
+        transform: translate(1500px, 0px);
+    }
+    to {
+        transform: translate(-150px, 0px);
+    }
+}
+#street-light1 img{
+    position: absolute;
+     width: 150px;
+    height: 195px;
+    top: 380px;
+    left: 550px;
+}
+#street-light2 img{
+    position: absolute;
+     width: 150px;
+    height: 195px;
+    top: 380px;
+    left: 950px;
+}
+#street-light3 img{
+    position: absolute;
+     width: 150px;
+    height: 175px;
+    top: 610px;
+    left: 30px;
+}
+#street-light4 img{
+    position: absolute;
+     width: 150px;
+    height: 175px;
+    top: 610px;
+    left: 330px;
+}
+#bicycle-guy img{
+    position: absolute;
+     width: 150px;
+    height: 150px;
+    top: 635px;
+    left:0px;
+    animation: bicycle-guy 5s linear 1s infinite;
+}
+@keyframes bicycle-guy {
+    from {
+        transform: translate(-150px, 0px);
+    }
+    to {
+        transform: translate(1500px, 0px);
+    }
+}
+#sports-car img{
+    position: absolute;
+     width: 280px;
+    height: 80px;
+    top: 570px;
+    left: 0px;
+     animation: sport-car 1.2s linear 1s infinite;
+}
+@keyframes sport-car {
+    from {
+        transform: translate(-150px, 0px);
+    }
+    to {
+        transform: translate(1500px, 0px);
+    }
+}
+
